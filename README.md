@@ -14,7 +14,7 @@ Changes stay in browser storage. **Reset sample** restores the fictional workspa
 
 I wanted to see whether a team could challenge a ranking without reopening every source. Four mentions can reflect one persistent customer. That’s why I kept source text visible and made the roadmap lanes editable.
 
-**What I know so far.** My former manager told me he uses NextSignal to track feedback. That is one person’s report. I haven’t measured team adoption or time saved. [Read the changelog](https://poojahegdeportfolio.netlify.app/cases/signal-to-roadmap#changelog).
+**What I know so far.** My former manager told me he uses NextSignal to track feedback. That is one person’s report. I haven’t measured team adoption or time saved.
 
 ## Trace one decision
 
